@@ -41,6 +41,20 @@ dejando tareas, insights e hitos a cumplir.
 
 Cada uno con una dedicación promedio de 3-4 horas divididas en semana y media. 
 
+#Librerías e Imports 
+  * NUMPY
+  *PANDAS
+  *NLTK
+  *SCIKIT-LEARN
+
+# Entendimiento de los datos 
+El conjunto de datos proporcionado consiste en fragmentos textuales que abordan temas relacionados con la igualdad de género, políticas públicas, y análisis socioeconómico desde diferentes perspectivas, incluyendo reformas legales, participación política, y desigualdades en el mercado laboral. Cada fragmento está etiquetado con un valor de 5, lo que sugiere una categorización que puede estar relacionada con la relevancia o tema específico dentro de un estudio más amplio sobre los Objetivos de Desarrollo Sostenible (ODS). Para entender estos datos, es importante analizar la distribución de temas, identificar palabras clave, y determinar cómo estas ideas se alinean con los ODS, especialmente los ODS 3, 4, y 5, que se centran en salud, educación y equidad de género.
+
+# Preparación y limpieza de datos
+
+El código realiza un exhaustivo proceso de limpieza y preprocesamiento de texto en los conjuntos de datos de entrenamiento y prueba. Primero, se corrigen caracteres especiales y codificaciones incorrectas, eliminando caracteres no deseados y espacios en blanco adicionales. Luego, se convierte el texto a minúsculas, se eliminan las puntuaciones y las palabras que no son ASCII, y se eliminan las palabras vacías (stopwords) utilizando una lista de stopwords en español. Finalmente, se aplica lematización usando la biblioteca spaCy, que reduce las palabras a sus formas base o raíces, mejorando la consistencia de los datos para su posterior análisis. Este proceso prepara los textos para ser utilizados en modelos de aprendizaje automático, asegurando que la información sea precisa y relevante.
+
+
 # Modelos de aprendizaje usados 
 ## MultnomialNB
 Es un clasificador basado en el modelo de Naive Bayes, ideal para problemas de clasificación con características categóricas, como texto. Utiliza la distribución multinomial para modelar la probabilidad de cada clase dado un conjunto de características.
@@ -62,9 +76,9 @@ Es un ensamblaje de árboles de decisión que mejora la precisión mediante la a
 ### Métricas de evaluación
   * Accuracy
     ![Imagen1](https://github.com/user-attachments/assets/434f84ce-3fea-4a5d-b8a6-d48884d2fdab)
-  * Cross Valida
+  * Cross Validation
     ![Imagen2](https://github.com/user-attachments/assets/4a47b109-d9fe-450c-b6f0-a82af04464a1)
-tion
+
 
 
 
