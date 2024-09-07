@@ -46,6 +46,10 @@ Cada uno con una dedicación promedio de 3-4 horas divididas en semana y media.
   * PANDAS
   * NLTK
   * SCIKIT-LEARN
+# Entendimiento del negocio y enfoque analitico
+
+![image](https://github.com/user-attachments/assets/246506b7-26b7-4192-91de-e49d227aeded)
+
 
 # Entendimiento de los datos 
 El conjunto de datos proporcionado consiste en fragmentos textuales que abordan temas relacionados con la igualdad de género, políticas públicas, y análisis socioeconómico desde diferentes perspectivas, incluyendo reformas legales, participación política, y desigualdades en el mercado laboral. Cada fragmento está etiquetado con un valor de 5, lo que sugiere una categorización que puede estar relacionada con la relevancia o tema específico dentro de un estudio más amplio sobre los Objetivos de Desarrollo Sostenible (ODS). Para entender estos datos, es importante analizar la distribución de temas, identificar palabras clave, y determinar cómo estas ideas se alinean con los ODS, especialmente los ODS 3, 4, y 5, que se centran en salud, educación y equidad de género.
@@ -78,6 +82,11 @@ Es un ensamblaje de árboles de decisión que mejora la precisión mediante la a
     ![Imagen1](https://github.com/user-attachments/assets/434f84ce-3fea-4a5d-b8a6-d48884d2fdab)
   * Cross Validation
     ![Imagen2](https://github.com/user-attachments/assets/4a47b109-d9fe-450c-b6f0-a82af04464a1)
+
+# Mapa de actores relacionado con el producto de datos creado
+
+![Imagen de WhatsApp 2024-09-07 a las 13 35 59_08a02770](https://github.com/user-attachments/assets/c5173bd8-c544-41c4-9901-7d57aa74cd5b)
+
 
 
 
