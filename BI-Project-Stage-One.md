@@ -41,11 +41,11 @@ dejando tareas, insights e hitos a cumplir.
 
 Cada uno con una dedicación promedio de 3-4 horas divididas en semana y media. 
 
-#Librerías e Imports 
+# Librerías e Imports 
   * NUMPY
-  *PANDAS
-  *NLTK
-  *SCIKIT-LEARN
+  * PANDAS
+  * NLTK
+  * SCIKIT-LEARN
 
 # Entendimiento de los datos 
 El conjunto de datos proporcionado consiste en fragmentos textuales que abordan temas relacionados con la igualdad de género, políticas públicas, y análisis socioeconómico desde diferentes perspectivas, incluyendo reformas legales, participación política, y desigualdades en el mercado laboral. Cada fragmento está etiquetado con un valor de 5, lo que sugiere una categorización que puede estar relacionada con la relevancia o tema específico dentro de un estudio más amplio sobre los Objetivos de Desarrollo Sostenible (ODS). Para entender estos datos, es importante analizar la distribución de temas, identificar palabras clave, y determinar cómo estas ideas se alinean con los ODS, especialmente los ODS 3, 4, y 5, que se centran en salud, educación y equidad de género.
