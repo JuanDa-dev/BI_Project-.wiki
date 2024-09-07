@@ -34,3 +34,38 @@ opiniones, al igual que analizar las palabras que llevan a relacionar una opini�
   * Se usó ASUM-DM para ir desarrollando el proyecto parte por parte y un pseudo scrum para ir
 dejando tareas, insights e hitos a cumplir. 
 
+## Asignamos roles a los (3) miembros del equipo 
+  *Juan: Líder del Proyecto & Datos
+  *Mateo: Lider de negocio
+  *Camilo: Lider de analítica 
+
+Cada uno con una dedicación promedio de 3-4 horas divididas en semana y media. 
+
+# Modelos de aprendizaje usados 
+## MultnomialNB
+Es un clasificador basado en el modelo de Naive Bayes, ideal para problemas de clasificación con características categóricas, como texto. Utiliza la distribución multinomial para modelar la probabilidad de cada clase dado un conjunto de características.
+### Métricas de evaluación
+  * Accuracy
+    ![Image5](https://github.com/user-attachments/assets/61333d3e-d147-4bf6-a0df-c99a238347d6)
+  * Cross Validation
+    ![Image6](https://github.com/user-attachments/assets/ec0d9fba-2eef-4c1c-a4f4-8e91100d4488) 
+
+## Support Vector Machine
+Es un clasificador que busca encontrar el hiperplano óptimo que separa las clases en el espacio de características. SVM es eficaz en espacios de alta dimensión y para problemas de clasificación complejos.
+### Métricas de evaluación
+  * Accuracy
+     ![Imagen3](https://github.com/user-attachments/assets/48c82967-aad4-48d1-aaf4-84ac5a2105a6)
+  * Cross Validation
+     ![Imagen4](https://github.com/user-attachments/assets/0cf90763-c3ef-4d86-bffc-ed327cec7c44)
+## Random Forest
+Es un ensamblaje de árboles de decisión que mejora la precisión mediante la agregación de múltiples árboles entrenados en subconjuntos aleatorios de datos. Reduce el riesgo de sobreajuste y es robusto a variaciones en los datos.
+### Métricas de evaluación
+  * Accuracy
+    ![Imagen1](https://github.com/user-attachments/assets/434f84ce-3fea-4a5d-b8a6-d48884d2fdab)
+  * Cross Valida
+    ![Imagen2](https://github.com/user-attachments/assets/4a47b109-d9fe-450c-b6f0-a82af04464a1)
+tion
+
+
+
+
