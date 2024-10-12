@@ -1,12 +1,12 @@
 # Roles de cada integrante
 
-* Líder de proyecto: Juan Anzola (97 puntos)
+* Líder de proyecto: Juan Anzola (33 puntos) (3 Horas de trabajo)
 
-* Ingeniero de datos: Camilo Morillo (90 puntos) 
+* Ingeniero de datos: Camilo Morillo (33 puntos) (3 Horas de trabajo)
 
-* Ingeniero de software responsable del diseño de la aplicación y resultados: Juan Anzola , Mateo Anaya y Camilo Morillo
+* Ingeniero de software :  Mateo Anaya (33 puntos) (3 Horas de trabajo)
 
-*  Ingeniero de software responsable de desarrollar la aplicación final: Mateo Anaya (90 puntos)
+
 
 # Objetivos
 
