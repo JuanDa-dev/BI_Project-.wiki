@@ -18,3 +18,29 @@ Para la implementacion de la API se utilizo el framework _Flask_ . Aqui se imple
 * **predict:** Para el endpoint de predict se requiere un JSON con dos campos, text y model, dichos campos corresponden al texto sobre el cual se realizara la prediccion y al modelo con el cual se realiza. Este endpoint retorna un JSON con tres campos que describen la prediccion realiza, las probabilidades obtenidas y la correspondiente precision.
 
 * **retrain:** El endpoint encargado de realizar el reentramiento de los modelos, este requiere un JSON con los campos text, label y model. Dichos campos indican el texto con el cual se reentrenara el modelo (Caracteristicas), la etiqueta correspondiente al texto y el modelo que se reentrenara. Este endpoint retorna un JSON con los campos de accuracy, precision, recall, F1_score.
+
+# Desarrollo de la aplicacion y justificacion
+
+El usuario principal de esta aplicación sería alguien dentro de una organización que busca alinear sus actividades o proyectos con los Objetivos de Desarrollo Sostenible (ODS). Este usuario podría ser:
+
+* Analista de sostenibilidad: Encargado de evaluar y medir el impacto de las iniciativas de la organización en términos de los ODS.
+
+* Consultor de impacto social: Trabaja asesorando a empresas u organizaciones para cumplir con los estándares de sostenibilidad global.
+
+* Gerente de responsabilidad social corporativa (RSC): Responsable de garantizar que las acciones de la organización estén alineadas con los ODS y otros marcos de sostenibilidad.
+
+Esta aplicación podría integrarse en un proceso de reporte o evaluación del impacto de los proyectos dentro de la organización. Un flujo de trabajo típico podría ser:
+
+* El usuario ingresa un texto que describe una actividad, proyecto o iniciativa.
+* La aplicación clasifica el texto bajo el ODS correspondiente (por ejemplo, ODS 3: Salud y bienestar).
+* Con base en la predicción, se generan reportes de alineación con los ODS o se ajustan estrategias para asegurar el cumplimiento con las metas de sostenibilidad.
+
+La capacidad de reentrenar los modelos es clave para garantizar que la herramienta se mantenga precisa con el tiempo, ya que los proyectos y enfoques pueden evolucionar. Por lo tanto, los datos más recientes y específicos de la organización pueden afinar el modelo de predicción para reflejar cambios en las prioridades o enfoques de sostenibilidad.
+
+Para estos roles, la aplicación es crucial porque:
+
+* Automatización: Facilita la clasificación rápida y precisa de grandes volúmenes de información, ahorrando tiempo y esfuerzo manual.
+
+* Toma de decisiones: Mejora la capacidad de evaluar el impacto de proyectos en función de su alineación con los ODS, lo que ayuda en la planificación estratégica.
+
+* Cumplimiento y reputación: Permite garantizar que la organización esté alineada con marcos internacionales de sostenibilidad, lo cual es importante tanto para el cumplimiento normativo como para la reputación.
