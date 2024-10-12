@@ -2,7 +2,7 @@
 
 * Líder de proyecto: Juan Anzola (97 puntos)
 
-* Ingeniero de datos: Camilo Morrillo (90 puntos) 
+* Ingeniero de datos: Camilo Morillo (90 puntos) 
 
 * Ingeniero de software responsable del diseño de la aplicación y resultados: Juan Anzola , Mateo Anaya y Camilo Morillo
 
