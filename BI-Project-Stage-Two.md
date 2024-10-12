@@ -1,3 +1,13 @@
+# Roles de cada integrante
+
+* Líder de proyecto: Juan Anzola (97 puntos)
+
+* Ingeniero de datos: Camilo Morrillo (90 puntos) 
+
+* Ingeniero de software responsable del diseño de la aplicación y resultados: Juan Anzola , Mateo Anaya y Camilo Morillo
+
+*  Ingeniero de software responsable de desarrollar la aplicación final: Mateo Anaya (90 puntos)
+
 # Objetivos
 
 * Automatizar un proceso replicable para aplicar la metodología de analítica de textos en
